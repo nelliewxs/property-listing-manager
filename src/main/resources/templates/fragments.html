@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru" xmlns:th="http://www.thymeleaf.org">
+<head><meta charset="UTF-8"><title>Fragments</title></head>
+<body>
+
+<nav th:fragment="nav" class="navbar navbar-expand navbar-dark bg-dark px-3 mb-4">
+  <a class="navbar-brand" th:href="@{/}">Property Listing Manager</a>
+  <div class="navbar-nav">
+    <a class="nav-link" th:href="@{/}">Каталог</a>
+    <a class="nav-link" th:href="@{/favorites}">Избранное</a>
+    <a class="nav-link" th:href="@{/viewings}">Мои заявки</a>
+    <a class="nav-link text-warning" th:href="@{/admin/properties}">Админ-панель</a>
+  </div>
+</nav>
+
+<div th:fragment="adminnav" class="container mb-3">
+  <ul class="nav nav-pills">
+    <li class="nav-item"><a class="nav-link" th:href="@{/admin/properties}">Объекты</a></li>
+    <li class="nav-item"><a class="nav-link" th:href="@{/admin/viewings}">Заявки на просмотр</a></li>
+    <li class="nav-item"><a class="nav-link" th:href="@{/admin/agents}">Агенты</a></li>
+    <li class="nav-item"><a class="nav-link" th:href="@{/admin/types}">Типы</a></li>
+  </ul>
+</div>
+
+</body>
+</html>
